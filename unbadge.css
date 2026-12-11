@@ -1,0 +1,33 @@
+/* unbadge - hide the "Powered by Netlify" badge.
+ *
+ * Netlify renders the badge inside an isolated iframe, so the badge's own
+ * markup can't be styled. The iframe host element does live in your page,
+ * though, so hiding the host hides the whole badge.
+ *
+ * Prefer Netlify's documented switch when your plan allows it:
+ * Project configuration > General > Powered by Netlify badge.
+ */
+#nl-badge-frame,
+#nl-badge,
+#netlify-badge,
+.netlify-badge,
+[data-netlify-badge],
+[id^="nl-badge"],
+iframe[src*="netlify.com/badge"],
+iframe[src*="netlify-badge"],
+iframe[src*="app.netlify.com/badge"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: 0 !important;
+  max-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
+}

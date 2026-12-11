@@ -1,0 +1,39 @@
+{
+  "name": "unbadge",
+  "version": "1.0.0",
+  "description": "Hide the \"Powered by Netlify\" badge with one stylesheet or a tiny zero-dependency script.",
+  "keywords": [
+    "netlify",
+    "badge",
+    "powered-by-netlify",
+    "css",
+    "unbadge"
+  ],
+  "license": "MIT",
+  "author": "4ti8o",
+  "main": "unbadge.js",
+  "browser": "unbadge.js",
+  "style": "unbadge.css",
+  "exports": {
+    ".": "./unbadge.js",
+    "./unbadge.js": "./unbadge.js",
+    "./unbadge.css": "./unbadge.css"
+  },
+  "files": [
+    "unbadge.js",
+    "unbadge.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "./unbadge.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/4ti8o/unbadge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/4ti8o/unbadge/issues"
+  },
+  "homepage": "https://github.com/4ti8o/unbadge#readme"
+}
